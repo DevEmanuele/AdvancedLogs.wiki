@@ -8,7 +8,7 @@
 * IPs;
 * Chat;
 * Commands;
-* Login/Logout.
+* Logins/Logouts.
 
 
 ### Commands:
