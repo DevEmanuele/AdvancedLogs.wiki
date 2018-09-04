@@ -14,7 +14,7 @@
 ### Commands:
  - **/logs** - Help command;
  - **/logs commands** - Shows the last commands executed by players;
- - **logs chat** - Shows the last chat submitted by players;
+ - **/logs chat** - Shows the last chat submitted by players;
  - **/logs login** - Shows the last logins;
  - **/logs logout** - Shows the last logouts;
  - **/logs session** Shows the last session (logins and logouts).
