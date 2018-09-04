@@ -17,7 +17,7 @@
  - **logs chat** - Shows the last chat submitted by players;
  - **/logs login** - Shows the last logins;
  - **/logs logout** - Shows the last logouts;
- - **/logs session** Shoes the last session (logins and logouts).
+ - **/logs session** Shows the last session (logins and logouts).
 
 ### Options:
  - Check for data;
